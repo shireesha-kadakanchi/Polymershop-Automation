@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Polymer Shop Test Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="browser" value="chrome"/>
+  <test thread-count="2" parallel="tests" name="Firefox Tests(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="com.polymershop.tests.ProductTests">
+        <methods>
+          <include name="testProductDetails"/>
+          <include name="testProductListingPageLoads"/>
+          <include name="testProductSorting"/>
+          <include name="setup"/>
+          <include name="testProductDetailPageLoads"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.polymershop.tests.ProductTests -->
+      <class name="com.polymershop.tests.HomePageTests">
+        <methods>
+          <include name="testCartNavigation"/>
+          <include name="testProductCategoriesDisplay"/>
+          <include name="testNavigationMenuItems"/>
+          <include name="setup"/>
+          <include name="testSearchFunctionality"/>
+          <include name="testFeaturedProductsSection"/>
+          <include name="testMultipleFeaturedProducts"/>
+          <include name="tearDown"/>
+          <include name="testHomePageLoads"/>
+        </methods>
+      </class> <!-- com.polymershop.tests.HomePageTests -->
+      <class name="com.polymershop.tests.CartTests">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testRemoveProductFromCart"/>
+          <include name="testClearCart"/>
+          <include name="setup"/>
+          <include name="testAddProductToCart"/>
+          <include name="testCartSubtotalCalculation"/>
+        </methods>
+      </class> <!-- com.polymershop.tests.CartTests -->
+    </classes>
+  </test> <!-- Firefox Tests(failed) -->
+  <test thread-count="2" parallel="tests" name="Chrome Tests(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.polymershop.tests.ProductTests">
+        <methods>
+          <include name="testProductDetails"/>
+          <include name="testProductListingPageLoads"/>
+          <include name="testProductSorting"/>
+          <include name="setup"/>
+          <include name="testProductDetailPageLoads"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.polymershop.tests.ProductTests -->
+      <class name="com.polymershop.tests.HomePageTests">
+        <methods>
+          <include name="testCartNavigation"/>
+          <include name="testProductCategoriesDisplay"/>
+          <include name="testNavigationMenuItems"/>
+          <include name="setup"/>
+          <include name="testFeaturedProductsSection"/>
+          <include name="testSearchFunctionality"/>
+          <include name="testMultipleFeaturedProducts"/>
+          <include name="tearDown"/>
+          <include name="testHomePageLoads"/>
+        </methods>
+      </class> <!-- com.polymershop.tests.HomePageTests -->
+      <class name="com.polymershop.tests.CartTests">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testRemoveProductFromCart"/>
+          <include name="testClearCart"/>
+          <include name="setup"/>
+          <include name="testAddProductToCart"/>
+          <include name="testCartSubtotalCalculation"/>
+        </methods>
+      </class> <!-- com.polymershop.tests.CartTests -->
+      <class name="com.polymershop.tests.CheckoutTests">
+        <methods>
+          <include name="testCheckoutProcess"/>
+          <include name="testCheckoutPageLoads"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.polymershop.tests.CheckoutTests -->
+    </classes>
+  </test> <!-- Chrome Tests(failed) -->
+</suite> <!-- Failed suite [Polymer Shop Test Suite] -->
